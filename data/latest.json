@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T19:16:02+08:00",
+  "generated_at": "2026-12-11T20:00:47+08:00",
   "timezone": "Asia/Shanghai",
   "observation_window": {
     "natural_days": 5,
@@ -12,10 +12,10 @@
       "symbol": "000001.SH",
       "market": "CN",
       "currency": "CNY",
-      "trade_date": "2026-12-10",
-      "close": 3652.7078,
-      "previous_close": 3635.071,
-      "change_pct": 0.4852,
+      "trade_date": "2026-12-11",
+      "close": 3629.0979,
+      "previous_close": 3652.708,
+      "change_pct": -0.6464,
       "source": "yfinance"
     },
     "399001.SZ": {
@@ -23,10 +23,10 @@
       "symbol": "399001.SZ",
       "market": "CN",
       "currency": "CNY",
-      "trade_date": "2026-12-10",
-      "close": 10795.0996,
-      "previous_close": 10667.4502,
-      "change_pct": 1.1966,
+      "trade_date": "2026-12-11",
+      "close": 10684.3574,
+      "previous_close": 10795.0996,
+      "change_pct": -1.0259,
       "source": "yfinance"
     },
     "^HSI": {
@@ -34,10 +34,10 @@
       "symbol": "^HSI",
       "market": "HK",
       "currency": "HKD",
-      "trade_date": "2026-12-10",
-      "close": 22424.4297,
-      "previous_close": 22443.2891,
-      "change_pct": -0.084,
+      "trade_date": "2026-12-11",
+      "close": 22227.4102,
+      "previous_close": 22424.4297,
+      "change_pct": -0.8786,
       "source": "yfinance"
     },
     "^DJI": {
@@ -45,10 +45,10 @@
       "symbol": "^DJI",
       "market": "US",
       "currency": "USD",
-      "trade_date": "2026-12-09",
-      "close": 50735.1719,
-      "previous_close": 50738.8008,
-      "change_pct": -0.0072,
+      "trade_date": "2026-12-10",
+      "close": 49148.5898,
+      "previous_close": 50735.1719,
+      "change_pct": -3.1272,
       "source": "yfinance"
     },
     "^GSPC": {
@@ -56,10 +56,10 @@
       "symbol": "^GSPC",
       "market": "US",
       "currency": "USD",
-      "trade_date": "2026-12-09",
-      "close": 7258.0698,
-      "previous_close": 7257.0801,
-      "change_pct": 0.0136,
+      "trade_date": "2026-12-10",
+      "close": 7046.5698,
+      "previous_close": 7258.0698,
+      "change_pct": -2.914,
       "source": "yfinance"
     },
     "^IXIC": {
@@ -67,10 +67,10 @@
       "symbol": "^IXIC",
       "market": "US",
       "currency": "USD",
-      "trade_date": "2026-12-09",
-      "close": 24063.3809,
-      "previous_close": 24026.1094,
-      "change_pct": 0.1551,
+      "trade_date": "2026-12-10",
+      "close": 23334.3398,
+      "previous_close": 24063.3809,
+      "change_pct": -3.0297,
       "source": "yfinance"
     },
     "GC=F": {
@@ -78,10 +78,10 @@
       "symbol": "GC=F",
       "market": "COMMODITY",
       "currency": "USD/oz",
-      "trade_date": "2026-12-10",
-      "close": 3799.3999,
-      "previous_close": 3801.8,
-      "change_pct": -0.0631,
+      "trade_date": "2026-12-11",
+      "close": 3761.2,
+      "previous_close": 3745.8,
+      "change_pct": 0.4111,
       "source": "yfinance"
     },
     "HG=F": {
@@ -89,10 +89,10 @@
       "symbol": "HG=F",
       "market": "COMMODITY",
       "currency": "USD/lb",
-      "trade_date": "2026-12-10",
-      "close": 5.631,
-      "previous_close": 5.5785,
-      "change_pct": 0.9411,
+      "trade_date": "2026-12-11",
+      "close": 5.554,
+      "previous_close": 5.475,
+      "change_pct": 1.4429,
       "source": "yfinance"
     },
     "CL=F": {
@@ -100,10 +100,10 @@
       "symbol": "CL=F",
       "market": "COMMODITY",
       "currency": "USD/bbl",
-      "trade_date": "2026-12-10",
-      "close": 82.21,
-      "previous_close": 82.01,
-      "change_pct": 0.2439,
+      "trade_date": "2026-12-11",
+      "close": 77.28,
+      "previous_close": 81.91,
+      "change_pct": -5.6526,
       "source": "yfinance"
     },
     "BZ=F": {
@@ -111,10 +111,10 @@
       "symbol": "BZ=F",
       "market": "COMMODITY",
       "currency": "USD/bbl",
-      "trade_date": "2026-12-10",
-      "close": 89.97,
-      "previous_close": 89.7,
-      "change_pct": 0.301,
+      "trade_date": "2026-12-11",
+      "close": 83.38,
+      "previous_close": 90.18,
+      "change_pct": -7.5405,
       "source": "yfinance"
     },
     "002714.SZ": {
@@ -122,10 +122,10 @@
       "symbol": "002714.SZ",
       "market": "CN",
       "currency": "CNY",
-      "trade_date": "2026-12-10",
-      "close": 44.57,
-      "previous_close": 43.73,
-      "change_pct": 1.9209,
+      "trade_date": "2026-12-11",
+      "close": 44.36,
+      "previous_close": 44.57,
+      "change_pct": -0.4712,
       "source": "yfinance"
     },
     "601899.SH": {
@@ -133,10 +133,10 @@
       "symbol": "601899.SH",
       "market": "CN",
       "currency": "CNY",
-      "trade_date": "2026-12-10",
-      "close": 25.16,
-      "previous_close": 24.8,
-      "change_pct": 1.4516,
+      "trade_date": "2026-12-11",
+      "close": 24.76,
+      "previous_close": 25.16,
+      "change_pct": -1.5898,
       "source": "yfinance"
     }
   },
